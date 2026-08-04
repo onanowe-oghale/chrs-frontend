@@ -1,0 +1,1 @@
+export default function StatsCard({ label, value, trend }) { return <article className="card"><div className="stat-label">{label}</div><div className="stat-value">{value}</div>{trend && <div className="stat-trend">{trend}</div>}</article> }

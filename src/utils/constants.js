@@ -1,0 +1,5 @@
+export const REGIONS = ['North Central', 'North East', 'North West', 'South East', 'South South', 'South West']
+export const DISEASES = ['Cholera', 'Lassa Fever', 'COVID-19', 'Measles', 'Malaria', 'Typhoid', 'Unknown']
+export const SYMPTOMS = ['Fever', 'Vomiting', 'Diarrhea', 'Bleeding', 'Cough', 'Rash', 'Headache', 'Joint Pain']
+export const SEVERITY_LEVELS = ['Mild', 'Moderate', 'Severe', 'Critical']
+export const PATIENT_STATUS = ['At Home', 'Admitted to Local Clinic', 'Deceased', 'Recovered']

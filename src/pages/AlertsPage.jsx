@@ -1,0 +1,3 @@
+import { seedAlerts } from '../services/mockData.js'
+import { formatDate } from '../utils/formatters.js'
+export default function AlertsPage() { return <div className="page"><div className="page-head"><div><h1>Outbreak alerts</h1><p className="muted">Threshold and cluster notifications requiring attention.</p></div></div><div className="grid">{seedAlerts.map((alert) => <article className="card" key={alert.id}><span className={`badge ${alert.level.toLowerCase()}`}>{alert.level}</span><h2>{alert.title}</h2><p>{alert.cases} cases reported in {alert.region}.</p><p className="muted">Opened {formatDate(alert.createdAt)}</p></article>)}</div></div> }
